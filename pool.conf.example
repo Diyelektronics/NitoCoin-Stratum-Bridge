@@ -1,0 +1,28 @@
+{
+    "btcd":  [
+                 {
+                     "url":  "127.0.0.1:8336",
+                     "auth":  "rpcuser",
+                     "pass":  "rpcpassword",
+                     "notify":  true
+                 }
+             ],
+    "btcaddress":  "YOUR_NITOCOIN_ADDRESS_HERE",
+    "pooltag":  "DIY-EleKtronics",
+    "btcsig":  "/DIY EleKtronics/",
+    "donation":  0.0,
+    "nonce1length":  4,
+    "nonce2length":  8,
+    "serverurl":  [
+                      "127.0.0.1:3336"
+                  ],
+    "mindiff":  1000,
+    "startdiff":  1000,
+    "maxdiff":  0,
+    "highdiff":  1000000,
+    "update_interval":  30,
+    "blockpoll":  100,
+    "version_mask":  "1fffe000",
+    "zmqblock":  "",
+    "logdir":  "logs"
+}
